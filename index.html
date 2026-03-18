@@ -4,36 +4,238 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portfolio Daniel</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="tema-minimal.css" />
 </head>
 <body>
 
-  <header class="hero">
-    <p class="hero__tag">Estudiante Front End</p>
-    <h1 class="hero__title">Hola, soy Daniel</h1>
-    <p class="hero__subtitle">
-      Estoy aprendiendo HTML, CSS y JavaScript para crear experiencias web atractivas.
-    </p>
-    <button id="btnSaludo">Haz clic para saludar</button>
+  <header class="nav" id="inicio">
+    <span class="nav__logo">PORTFOLIO DE DANIEL<span class="nav__logo--accent">.</span></span>
+
+    <nav class="nav__links">
+      <a href="#sobre-mi" class="nav__link">Sobre mí</a>
+      <a href="#habilidades" class="nav__link">Habilidades</a>
+      <a href="#proyectos" class="nav__link">Proyectos</a>
+      <a href="#contacto" class="nav__link">Contacto</a>
+    </nav>
   </header>
+  <section class="hero">
+    <p class="hero__eyebrow">Estudiante Front End</p>
+    <h1 class="hero__title">
+      Hola, soy <span class="hero__title--accent">DANIEL</span>
+    </h1>
+    <p class="hero__subtitle">
+      Estoy aprendiendo a construir experiencias web con HTML, CSS y JavaScript.
+      Este es mi espacio para mostrar lo que voy creando  
+    </p>
+    <button class="btn btn--primary" id="btnSaludo">Salúdame</button>
+  </section>
 
   <main>
-    <section class="section">
-      <h2>Sobre mí</h2>
-      <p>
-        Me gusta diseñar interfaces limpias y convertir ideas en páginas web.
-      </p>
-    </section>
+  <section class="seccion" id="sobre-mi">
+    <h2 class="seccion__titulo">Sobre mí</h2>
+    <div class="sobre-mi">
+          <div class="sobre-mi__avatar">D</div>
+          <div class="sobre-mi__texto">
+            <p>
+              Tengo 15 años y estoy aprendiendo a programar y a hacer cosas que cualquier persona del mundo puede usar desde su movil u ordenador.
+            </p>
+            <p>
+              Actualmente estoy aprendiendo los fundamentos basicos del desarrollo web: HTML para la estructura, CSS para el diseño y JavaScript para añadir interactividad
+            </p>
+          </div>
+    </div>
+  </section>
 
-    <section class="section">
-      <h2>Mis habilidades iniciales</h2>
-      <ul>
-        <li>HTML semántico</li>
-        <li>CSS básico</li>
-        <li>JavaScript básico</li>
-      </ul>
-    </section>
-  </main>
+  <section class="seccion" id="habilidades">
+    <h2 class="seccion__titulo">Habilidades</h2>
+    <p class="seccion__descripcion">
+      Tecnologías que estoy aprendiendo y practicando
+    </p>
+
+    <div class="proyectos-grid">
+
+      <div class="habilidades-grid">
+
+        <article class="skill-card">
+          <span class="skill-card__icono">🌐</span>
+          <h3 class="skill-card__nombre">HTML</h3>
+          <p class="skill-card__nivel">Aprendiendo la estructura</p>
+          <div class="skill-card__barra">
+            <div class="skill-card__progreso" style="width: 60%; height: 2px;"></div>
+          </div>
+        </article>
+
+      
+        <article class="skill-card">
+          <span class="skill-card__icono">🎨</span>
+          <h3 class="skill-card__nombre">CSS</h3>
+          <p class="skill-card__nivel">Aprendiendo el diseño</p>
+          <div class="skill-card__barra">
+            <div class="skill-card__progreso" style="width: 45%; height: 2px;"></div>
+          </div>
+        </article>
+
+        
+        <article class="skill-card">
+          <span class="skill-card__icono">⚡</span>
+          <h3 class="skill-card__nombre">JavaScript</h3>
+          <p class="skill-card__nivel">Primeros pasos</p>
+          <div class="skill-card__barra">
+            <div class="skill-card__progreso" style="width: 25%; height: 2px;"></div>
+          </div>
+        </article>
+
+    
+        <article class="skill-card">
+          <span class="skill-card__icono">🐙</span>
+          <h3 class="skill-card__nombre">Git & GitHub</h3>
+          <p class="skill-card__nivel">Aprendiendo a usarlo</p>
+          <div class="skill-card__barra">
+            <div class="skill-card__progreso" style="width: 30%; height: 2px;"></div>
+          </div>
+        </article>
+
+      </div>
+  </section>
+
+  <section class="seccion" id="proyectos">
+    <h2 class="seccion__titulo">Proyectos</h2> 
+    <p class="seccion__descripcion">
+      Trabajos que he realizado durante mi aprendizaje:
+    </p>
+
+    <div class="proyectos-grid" id="proyectosGrid">
+
+      <article class="proyecto-card" data-category="web">
+        <div class="proyecto-card__imagen">🌮</div>
+        <div class="proyecto-card__cuerpo">
+          <span class="proyecto-card__tag">Web</span>
+          <h3 class="proyecto-card__titulo">Landing de restaurante</h3>
+          <p class="proyecto-card__desc">
+            Pagina de presentacion con menu, galeria y reservas.
+          </p>
+        </div>
+      </article>
+
+          <article class="proyecto-card" data-category="web">
+        <div class="proyecto-card__imagen">🌮</div>
+        <div class="proyecto-card__cuerpo">
+          <span class="proyecto-card__tag">Web</span>
+          <h3 class="proyecto-card__titulo">Landing de restaurante</h3>
+          <p class="proyecto-card__desc">
+            Pagina de presentacion con menu, galeria y reservas.
+          </p>
+        </div>
+      </article>
+
+          <article class="proyecto-card" data-category="web">
+        <div class="proyecto-card__imagen">🌮</div>
+        <div class="proyecto-card__cuerpo">
+          <span class="proyecto-card__tag">Web</span>
+          <h3 class="proyecto-card__titulo">Landing de restaurante</h3>
+          <p class="proyecto-card__desc">
+            Pagina de presentacion con menu, galeria y reservas.
+          </p>
+        </div>
+      </article>
+
+          <article class="proyecto-card" data-category="web">
+        <div class="proyecto-card__imagen">🌮</div>
+        <div class="proyecto-card__cuerpo">
+          <span class="proyecto-card__tag">Web</span>
+          <h3 class="proyecto-card__titulo">Landing de restaurante</h3>
+          <p class="proyecto-card__desc">
+            Pagina de presentacion con menu, galeria y reservas.
+          </p>
+        </div>
+      </article>
+
+          <article class="proyecto-card" data-category="web">
+        <div class="proyecto-card__imagen">🌮</div>
+        <div class="proyecto-card__cuerpo">
+          <span class="proyecto-card__tag">Web</span>
+          <h3 class="proyecto-card__titulo">Landing de restaurante</h3>
+          <p class="proyecto-card__desc">
+            Pagina de presentacion con menu, galeria y reservas.
+          </p>
+        </div>
+      </article>
+
+          <article class="proyecto-card" data-category="web">
+        <div class="proyecto-card__imagen">🌮</div>
+        <div class="proyecto-card__cuerpo">
+          <span class="proyecto-card__tag">Web</span>
+          <h3 class="proyecto-card__titulo">Landing de restaurante</h3>
+          <p class="proyecto-card__desc">
+            Pagina de presentacion con menu, galeria y reservas.
+          </p>
+        </div>
+      </article>
+
+
+    </div>
+  </section>
+
+  <section class="seccion" id="contacto">
+    <h2 class="seccion__titulo">Contacto</h2>
+    <p class="seccion__descripcion">
+      ¿Tienes un proyecto en mente? ¡Escríbeme!
+    </p>
+    
+    <form class="form" id="formContacto" novalidate>
+
+      <div class="form__grupo">
+        <label class="form__label" for="nombre">Nombre</label>
+        <input
+          class="form__input"
+          type="text"
+          id="nombre"
+          name="nombre"
+          placeholder="Tu nombre completo"
+          autocomplete="name"
+        />
+        <span class="form__error" id="errorNombre"></span>
+      </div>
+
+          <div class="form__grupo">
+        <label class="form__label" for="nombre">Email</label>
+        <input
+          class="form__input"
+          type="email"
+          id="email"
+          name="email"
+          placeholder="tu@email.com"
+          autocomplete="email"
+        />
+        <span class="form__error" id="errorEmail"></span>
+      </div>
+
+          <div class="form__grupo">
+        <label class="form__label" for="nombre">Mensaje</label>
+        <textarea
+          class="form__input form__textarea"
+          id="mensaje"
+          name="mensaje"
+          rows="4"
+          placeholder="Cuéntame en qué puedo ayudarte..."
+          autocomplete="name"
+        ></textarea>
+        <span class="form__error" id="errorMensaje"></span>
+      </div>
+
+      <button class="btn btn--primary" type="submit" id="btnEnviar">Enviar mensaje</button>
+
+      <p class="form__exito" id="mensajeExito"></p>
+    </form>
+  </section>
+
+</main>
+
+  <footer class="footer">
+    <p class="footer__texto">
+      Hecho con 💻 y muchas ganas de aprender · 2026
+    </p>
+  </footer>
 
   <script src="script.js"></script>
 </body>
